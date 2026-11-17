@@ -119,6 +119,18 @@ export const courseCategories: CourseCategory[] = [
         provider: "Sekurak Academy",
         url: "https://media.licdn.com/dms/image/v2/D4D2DAQFwUhoNLirVHg/profile-treasury-document-images_1280/B4DZ.0u5QsH0Ao-/1/1785443621451?e=1786579200&v=beta&t=RMwWEuYo6OlrZ_goXmA6P3FGMgH9Ubsgmv0jzia_kb0",
       },
+      {
+        id: "github-actions",
+        name: "GitHub Actions",
+        provider: "Udemy",
+        url: "https://www.udemy.com/certificate/UC-4ba84e1b-7d68-4403-b8ae-cec0d2e9b4f5",
+      },
+      {
+        id: "az104-security-identity",
+        name: "AZ-104 - Azure Administrator - Identity and Security",
+        provider: "Udemy",
+        url: "https://www.udemy.com/certificate/UC-de790ddc-2491-4a1e-85d3-22e6a3464d71",
+      },
     ],
   },
   {
